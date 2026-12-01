@@ -66,10 +66,10 @@
 
 <div align="center">
   <a href="https://open.spotify.com/search/only%20you%20fern">
-    <img src="nowplaying.svg?v=4" width="100%" alt="On repeat: Only You by Fern, from the EP Loveless"/>
+    <img src="on-repeat-compact.svg" width="100%" alt="On repeat: Only You by Fern, from the EP Loveless"/>
   </a>
 </div>
 
 <div align="center">
-  <img src="footer.svg?v=4" width="100%" alt="Pattern Blue. Unit-00. Synchronization nominal."/>
+  <img src="pattern-blue-compact.svg" width="100%" alt="Pattern Blue. Unit-00. Synchronization nominal."/>
 </div>
