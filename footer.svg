@@ -1,11 +1,11 @@
-<svg width="640" height="52" viewBox="0 0 640 52" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="52" viewBox="0 0 900 52" xmlns="http://www.w3.org/2000/svg">
   <title>Pattern Blue. Unit-00. Synchronization nominal.</title>
-  <rect x=".5" y=".5" width="639" height="51" fill="#0A111D" stroke="#50637A"/>
+  <rect x=".5" y=".5" width="899" height="51" fill="#0A111D" stroke="#50637A"/>
   <path d="M24 15l9 5v11l-9 5-9-5V20z" fill="none" stroke="#A9C7E8"/>
   <circle cx="24" cy="25.5" r="2.5" fill="#F16B7E"/>
   <path d="M43 13v26m173-26v26" stroke="#35475D"/>
   <g font-family="Courier New, monospace" font-size="18">
     <text x="55" y="32" font-weight="bold" fill="#A9C7E8">PATTERN BLUE</text>
-    <text x="230" y="32" fill="#E8F1FA">Unit-00 · Synchronization nominal</text>
+    <text x="876" y="32" text-anchor="end" fill="#E8F1FA">Unit-00 · Synchronization nominal</text>
   </g>
 </svg>
