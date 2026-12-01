@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="177" viewBox="0 0 360 177">
+  <rect width="360" height="177" fill="#1b1b1b"/>
+  <path d="M14 12h332M14 97h332M14 165h332" stroke="#474747"/>
+  <path d="M14 12h28" stroke="#8ebb9f" stroke-width="2"/>
+  <text x="14" y="45" fill="#f0ece7" font-family="Georgia, serif" font-size="28">Timothy Tulang</text>
+  <g font-family="Arial, sans-serif" font-size="13.5" fill="#f0ece7">
+    <text x="14" y="68">Software developer building web and mobile apps.</text>
+    <text x="14" y="86" fill="#c3c3c3">Exploring full-stack development and applied AI / ML.</text>
+    <text x="14" y="118">Fourth-year Computer Science</text>
+    <text x="14" y="136">Pamantasan ng Lungsod ng Maynila</text>
+    <text x="14" y="154" fill="#c3c3c3">Manila, Philippines · GWA 1.19</text>
+  </g>
+</svg>

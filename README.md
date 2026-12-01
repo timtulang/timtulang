@@ -1,3 +1,5 @@
+<div align="center">
+
 <img src="assets/night-edition.webp" width="720" alt="Anime portrait in a warmly lit room at night">
 
 <p>
@@ -6,17 +8,28 @@
   <a href="mailto:tulangtimothy@gmail.com"><img src="assets/link-email.svg" width="90" alt="Email"></a>
 </p>
 
-<p><img src="assets/profile.svg" width="720" alt="Timothy Tulang, software developer and fourth-year Computer Science student in Manila, Philippines."></p>
+<p><picture>
+  <source media="(max-width: 600px)" srcset="assets/profile-mobile.svg">
+  <img src="assets/profile.svg" width="720" alt="Timothy Tulang, software developer and fourth-year Computer Science student in Manila, Philippines.">
+</picture></p>
 
-<p><img src="assets/stack.svg" width="720" alt="Technical stack covering languages, frontend, backend and data, AI and ML, and developer tools."></p>
+<p><picture>
+  <source media="(max-width: 600px)" srcset="assets/stack-mobile.svg">
+  <img src="assets/stack.svg" width="720" alt="Technical stack covering languages, frontend, backend and data, AI and ML, and developer tools.">
+</picture></p>
 
-<p><a href="https://open.spotify.com/search/only%20you%20fern"><img src="assets/nowplaying.svg" width="720" alt="On repeat: Only You by Fern. Find the track on Spotify."></a></p>
+<p><a href="https://open.spotify.com/search/only%20you%20fern"><img src="assets/track-strip.svg" width="360" alt="On repeat: Only You by Fern. Find the track on Spotify."></a></p>
 
-<img src="assets/contributions.svg" width="720" alt="Contributions">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/contributions-mobile.svg">
+  <img src="assets/contributions.svg" width="720" alt="Contributions">
+</picture>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/timtulang/timtulang/output/snake-afterhours-v3-light.svg">
   <img src="https://raw.githubusercontent.com/timtulang/timtulang/output/snake-afterhours-v3-dark.svg" width="720" alt="GitHub contribution activity shown as a snake animation">
 </picture>
+
+</div>
 
 <details>
 <summary>Profile and technical stack in text</summary>
