@@ -4,8 +4,8 @@
   <path d="M24 15l9 5v11l-9 5-9-5V20z" fill="none" stroke="#A9C7E8"/>
   <circle cx="24" cy="25.5" r="2.5" fill="#F16B7E"/>
   <path d="M43 13v26m173-26v26" stroke="#35475D"/>
-  <g font-family="Courier New, monospace" font-size="18">
-    <text x="55" y="32" font-weight="bold" fill="#A9C7E8">PATTERN BLUE</text>
-    <text x="876" y="32" text-anchor="end" fill="#E8F1FA">Unit-00 · Synchronization nominal</text>
+  <g font-family="Courier New, monospace" font-size="13">
+    <text x="55" y="30" font-weight="bold" fill="#A9C7E8">PATTERN BLUE</text>
+    <text x="876" y="30" text-anchor="end" fill="#E8F1FA">Unit-00 · Synchronization nominal</text>
   </g>
 </svg>
