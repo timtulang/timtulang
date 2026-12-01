@@ -1,52 +1,34 @@
-<div align="center">
-  <img src="assets/header.webp" width="100%" alt="Anime illustration of a warmly lit room at night" />
-  <img src="assets/divider.svg" width="100%" alt="" />
-</div>
+<img src="assets/night-edition.webp" width="720" alt="Anime portrait in a warmly lit room at night">
 
-<p align="center">
-  <a href="https://www.timtulang.me"><img alt="PORTFOLIO" src="https://img.shields.io/badge/PORTFOLIO-242527?style=for-the-badge&amp;logoColor=79B49A&amp;logo=vercel" /></a>
-  <a href="https://www.linkedin.com/in/tim-tulang-211a26293/"><img alt="LINKEDIN" src="https://img.shields.io/badge/LINKEDIN-242527?style=for-the-badge&amp;logoColor=EEEEEE&amp;logo=linkedin" /></a>
-  <a href="mailto:tulangtimothy@gmail.com"><img alt="EMAIL" src="https://img.shields.io/badge/EMAIL-242527?style=for-the-badge&amp;logoColor=D8A66D&amp;logo=gmail" /></a>
+<p>
+  <a href="https://www.timtulang.me"><img src="assets/link-portfolio.svg" width="90" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/tim-tulang-211a26293/"><img src="assets/link-linkedin.svg" width="90" alt="LinkedIn"></a>
+  <a href="mailto:tulangtimothy@gmail.com"><img src="assets/link-email.svg" width="90" alt="Email"></a>
 </p>
 
-## Hey, I'm Timothy.
+<p><img src="assets/profile.svg" width="720" alt="Timothy Tulang, software developer and fourth-year Computer Science student in Manila, Philippines."></p>
 
-<table>
-  <tr>
-    <td width="66%" valign="middle">
-      <b>Software developer &amp; Computer Science student.</b>
-      <br/><br/>
-      I'm in my fourth year at Pamantasan ng Lungsod ng Maynila. I build web and mobile applications, explore applied AI, and enjoy the process of making things that look as good as they work.
-      <br/><br/>
-      <b>Based in</b> Manila, Philippines<br/>
-      <b>GWA</b> 1.19<br/>
-      <b>Currently exploring</b> full-stack development &amp; machine learning
-    </td>
-    <td width="34%" align="center" valign="middle">
-      <a href="https://open.spotify.com/search/only%20you%20fern">
-        <img src="assets/nowplaying.svg" width="272" alt="On repeat: Only You by Fern" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p><img src="assets/stack.svg" width="720" alt="Technical stack covering languages, frontend, backend and data, AI and ML, and developer tools."></p>
 
-### What I work with
+<p><a href="https://open.spotify.com/search/only%20you%20fern"><img src="assets/nowplaying.svg" width="720" alt="On repeat: Only You by Fern. Find the track on Spotify."></a></p>
 
-| | Technologies |
-| :--- | :--- |
-| **Languages** | <img alt="Java" src="https://img.shields.io/badge/Java-242527?style=flat-square&amp;logoColor=D8A66D&amp;logo=openjdk" /> <img alt="Python" src="https://img.shields.io/badge/Python-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=python" /> <img alt="C#" src="https://img.shields.io/badge/C%23-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=dotnet" /> <img alt="SQL" src="https://img.shields.io/badge/SQL-242527?style=flat-square&amp;logoColor=EEEEEE" /> |
-| **Frontend** | <img alt="React" src="https://img.shields.io/badge/React-242527?style=flat-square&amp;logoColor=79B49A&amp;logo=react" /> <img alt="React Native" src="https://img.shields.io/badge/React%20Native-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=react" /> <img alt="Vite" src="https://img.shields.io/badge/Vite-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=vite" /> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=html5" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=css" /> <img alt="Figma" src="https://img.shields.io/badge/Figma-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=figma" /> |
-| **Backend & data** | <img alt="Supabase" src="https://img.shields.io/badge/Supabase-242527?style=flat-square&amp;logoColor=A65F5C&amp;logo=supabase" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=postgresql" /> <img alt=".NET" src="https://img.shields.io/badge/.NET-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=dotnet" /> <img alt="Dialogflow" src="https://img.shields.io/badge/Dialogflow-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=dialogflow" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=vercel" /> |
-| **AI / ML** | <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-242527?style=flat-square&amp;logoColor=D8A66D&amp;logo=tensorflow" /> <img alt="Weka" src="https://img.shields.io/badge/Weka-242527?style=flat-square&amp;logoColor=EEEEEE" /> <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=jupyter" /> |
-| **Tools** | <img alt="Android SDK" src="https://img.shields.io/badge/Android%20SDK-242527?style=flat-square&amp;logoColor=79B49A&amp;logo=android" /> <img alt="FlutterFlow" src="https://img.shields.io/badge/FlutterFlow-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=flutter" /> <img alt="Unity" src="https://img.shields.io/badge/Unity-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=unity" /> <img alt="Git" src="https://img.shields.io/badge/Git-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=git" /> <img alt="Linux" src="https://img.shields.io/badge/Linux-242527?style=flat-square&amp;logoColor=EEEEEE&amp;logo=linux" /> |
+<img src="assets/contributions.svg" width="720" alt="Contributions">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/timtulang/timtulang/output/snake-afterhours-v3-light.svg">
+  <img src="https://raw.githubusercontent.com/timtulang/timtulang/output/snake-afterhours-v3-dark.svg" width="720" alt="GitHub contribution activity shown as a snake animation">
+</picture>
 
-### A little progress every day
+<details>
+<summary>Profile and technical stack in text</summary>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/timtulang/timtulang/output/snake-afterhours-v3-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/timtulang/timtulang/output/snake-afterhours-v3-light.svg" />
-    <img src="https://raw.githubusercontent.com/timtulang/timtulang/output/snake-afterhours-v3-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
-  </picture>
-  <img src="assets/divider.svg" width="100%" alt="" />
-</div>
+**Timothy Tulang** is a software developer in Manila, Philippines, building web and mobile apps and exploring full-stack development, applied AI, and machine learning. I enjoy making things that look as good as they work.
+
+Fourth-year Computer Science student at Pamantasan ng Lungsod ng Maynila · GWA 1.19
+
+- **Languages** — Java, Python, C#, SQL
+- **Frontend** — React, React Native, Vite, HTML5, CSS3, Figma
+- **Backend & data** — Supabase, PostgreSQL, .NET, Dialogflow, Vercel
+- **AI / ML** — TensorFlow, Weka, Jupyter
+- **Tools** — Android SDK, FlutterFlow, Unity, Git, Linux
+
+</details>

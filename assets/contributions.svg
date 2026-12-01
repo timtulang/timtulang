@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="77" viewBox="0 0 640 77" role="img" aria-labelledby="title">
+  <title id="title">Contributions</title>
+  <rect width="640" height="77" fill="#1b1b1b"/>
+  <path d="M24 61H616" stroke="#494949"/>
+  <path d="M24 61h49" stroke="#8ebb9f" stroke-width="2"/>
+  <text x="24" y="47" font-family="Georgia, Times New Roman, serif" font-size="38" fill="#f0ece7">Contributions</text>
+  <g fill="#707070">
+    <rect x="570" y="24" width="8" height="8"/><rect x="583" y="24" width="8" height="8"/>
+    <rect x="570" y="37" width="8" height="8"/><rect x="596" y="37" width="8" height="8"/>
+  </g>
+  <rect x="583" y="37" width="8" height="8" fill="#8ebb9f"/>
+</svg>

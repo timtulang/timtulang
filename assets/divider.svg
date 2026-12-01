@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="10" viewBox="0 0 900 10" role="presentation">
-  <defs><style>
-    .travel { animation: drift 8s ease-in-out infinite alternate; }
-    @keyframes drift { from { transform: translateX(0px); } to { transform: translateX(772px); } }
-    @media (prefers-reduced-motion: reduce) { .travel { animation: none; } }
-  </style></defs>
-  <rect y="4" width="900" height="2" fill="#777777" opacity=".25"/>
-  <g class="travel"><rect x="0" y="4" width="55" height="2" fill="#579B80"/><rect x="58" y="4" width="39" height="2" fill="#D8A66D"/><rect x="100" y="4" width="28" height="2" fill="#A65F5C"/></g>
-</svg>

@@ -21,8 +21,23 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-afterhours-v3-dark.svg?color_snake=#D8A66D&color_dots=#242527,#393D3E,#53645D,#579B80,#A0C4AE
-            dist/snake-afterhours-v3-light.svg?color_snake=#A65F5C&color_dots=#E5E5E5,#BFC5C1,#8DA99A,#579B80,#386C59
+            dist/snake-afterhours-v3-dark.svg?color_snake=#D0A674&color_dots=#262626,#3D3D3D,#585858,#767676,#82AE97
+            dist/snake-afterhours-v3-light.svg?color_snake=#925824&color_dots=#E6E6E6,#C8C8C8,#A0A0A0,#767676,#43715D
+
+      - name: Respect reduced motion in generated SVGs
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          for theme in ("dark", "light"):
+              path = Path(f"dist/snake-afterhours-v3-{theme}.svg")
+              svg = path.read_text()
+              before, marker, after = svg.partition("</style>")
+              if not marker:
+                  raise SystemExit(f"Missing stylesheet in {path}")
+              reduced_motion = "@media(prefers-reduced-motion:reduce){*{animation:none!important}}"
+              path.write_text(before + reduced_motion + marker + after)
+          PY
 
       - name: Push to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
