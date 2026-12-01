@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="header-v2.svg?v=3" width="100%" alt="MAGI Terminal — Timothy John Tulang"/>
+  <img src="header-v2.svg?v=4" width="100%" alt="MAGI Terminal, Unit-00 pilot record. Timothy John Tulang, fourth-year BS Computer Science at PLM Manila. GWA 1.19. Java, React, Supabase, TensorFlow, and .NET."/>
 </div>
 
 <div align="center">
@@ -12,22 +12,28 @@
 
 <img src="divider.svg" width="100%" alt=""/>
 
-<div align="center">
-  <img src="stack-v2.svg" width="100%" alt="MAGI tech consensus: Frontend, Backend and Data, AI/ML"/>
-</div>
+## <img src="magi-mark.svg" width="14" height="14" alt=""> Tech Consensus
+
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | React, React Native, Vite, HTML5, CSS3, Figma |
+| **Backend & data** | Supabase, PostgreSQL, .NET, Dialogflow, Vercel |
+| **AI / ML** | Python, TensorFlow, Weka, Jupyter |
+| **Languages** | Java, Python, C#, SQL |
+| **Mobile & tools** | Android SDK, FlutterFlow, Unity, Git, Linux |
 
 <img src="divider.svg" width="100%" alt=""/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/timtulang/timtulang/output/snake-rei.svg" width="95%" alt="Contribution graph"/>
+  <img src="https://raw.githubusercontent.com/timtulang/timtulang/output/snake-rei.svg" width="100%" alt="Rei contribution snake showing GitHub activity"/>
 </div>
 
 <div align="center">
   <a href="https://open.spotify.com/search/only%20you%20fern">
-    <img src="nowplaying.svg" width="100%" alt="On repeat: Only You by Fern, from the EP Loveless"/>
+    <img src="nowplaying.svg?v=2" width="520" alt="On repeat: Only You by Fern, from the EP Loveless"/>
   </a>
 </div>
 
 <div align="center">
-  <img src="footer.svg" width="100%" alt="Pattern Blue. Unit-00. Synchronization nominal."/>
+  <img src="footer.svg?v=2" width="640" alt="Pattern Blue. Unit-00. Synchronization nominal."/>
 </div>
